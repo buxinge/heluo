@@ -1,0 +1,28 @@
+{
+  "name": "@buxinge/heluo",
+  "version": "0.1.0",
+  "description": "河洛理数确定性排盘库（天地数先后天命卦）",
+  "type": "module",
+  "main": "dist/index.js",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "esbuild src/index.ts --bundle --platform=node --format=esm --outfile=dist/index.js",
+    "test": "npm run build && node --test tests/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT",
+  "homepage": "https://buxinge.com",
+  "dependencies": {
+    "lunar-javascript": "^1.8.3"
+  },
+  "devDependencies": {
+    "esbuild": "^0.24.0",
+    "typescript": "^5.6.0"
+  }
+}
