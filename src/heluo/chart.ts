@@ -59,7 +59,7 @@ export function resolveYuantang(
   isYinHalfYear: boolean,
 ): { line: 1 | 2 | 3 | 4 | 5 | 6; trace: HeluoYuantangTrace } {
   const isYangHour = (YANG_HOURS as readonly string[]).includes(hourBranch);
-  const hourList = isYangHour ? [...YANG_HOURS] : [...YIN_HOURS];
+  const hourList: string[] = isYangHour ? [...YANG_HOURS] : [...YIN_HOURS];
   const hourIdx = hourList.indexOf(hourBranch);
   if (hourIdx < 0) throw Error(`无效出生时支：${hourBranch}`);
 
